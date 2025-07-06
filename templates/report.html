@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Report Incident{% endblock %}
+
+{% block content %}
+<h1 class="mb-4 text-center">Report a Cyberbullying Incident Anonymously</h1>
+
+{% if error %}
+<div class="alert alert-danger" role="alert">
+    {{ error }}
+</div>
+{% endif %}
+
+<form method="POST" enctype="multipart/form-data">
+    <div class="mb-3">
+        <label for="platform" class="form-label">Platform</label>
+        <select class="form-select" id="platform" name="platform">
+            <option value="">-- Select Platform --</option>
+            {% for p in platforms %}
+            <option value="{{ p }}">{{ p }}</option>
+            {% endfor %}
+        </select>
+    </div>
+    <div class="mb-3">
+        <label for="description" class="form-label">Incident Description <span class="text-danger">*</span></label>
+        <textarea class="form-control" id="description" name="description" rows="6" required></textarea>
+        <div class="form-text">Please provide as much detail as possible about the incident.</div>
+    </div>
+    <div class="mb-3">
+        <label for="location" class="form-label">Location (City/State)</label>
+        <input type="text" class="form-control" id="location" name="location">
+        <div class="form-text">Optional: Providing location can help authorities if needed.</div>
+    </div>
+    <div class="mb-3">
+        <label for="screenshot" class="form-label">Optional Screenshot Upload</label>
+        <input type="file" class="form-control" id="screenshot" name="screenshot" accept="image/*">
+        <div class="form-text">Upload any relevant screenshots (PNG, JPG, JPEG, GIF).</div>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit Report</button>
+</form>
+{% endblock %}

@@ -1,0 +1,196 @@
+/* Custom Dark Mode Styles */
+
+:root {
+    --background-color: #121212;
+    --text-color: #e0e0e0;
+    --card-background: #1e1e1e;
+    --card-border: #333;
+    --list-group-bg: #1e1e1e;
+    --list-group-border: #333;
+    --list-group-text: #e0e0e0;
+    --list-group-hover-bg: #2a2a2a;
+    --form-control-bg: #2a2a2a;
+    --form-control-border: #555;
+    --form-control-color: #e0e0e0;
+    --form-control-placeholder: #aaa;
+    --table-bg: #1e1e1e;
+    --table-border: #333;
+    --table-text: #e0e0e0;
+    --table-striped-bg: #2a2a2a;
+    --table-hover-bg: #3a3a3a;
+    --alert-success-bg: #1f362d;
+    --alert-success-border: #284c3d;
+    --alert-success-text: #a3daaf;
+    --alert-danger-bg: #4a2a2a;
+    --alert-danger-border: #6a3a3a;
+    --alert-danger-text: #e0a3a3;
+    --alert-info-bg: #2a3a4a;
+    --alert-info-border: #3a4a6a;
+    --alert-info-text: #a3c3e0;
+    --alert-warning-bg: #4a4a2a;
+    --alert-warning-border: #6a6a3a;
+    --alert-warning-text: #e0e0a3;
+}
+
+body.dark-mode {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* Adjust Bootstrap components for dark mode */
+.dark-mode .navbar-dark.bg-dark {
+    background-color: #0a0a0a !important;
+}
+
+.dark-mode .card {
+    background-color: var(--card-background);
+    border-color: var(--card-border);
+    color: var(--text-color);
+}
+
+.dark-mode .card-title {
+    color: var(--text-color);
+}
+
+.dark-mode .list-group-item {
+    background-color: var(--list-group-bg);
+    border-color: var(--list-group-border);
+    color: var(--list-group-text);
+}
+
+.dark-mode .list-group-item:hover {
+     background-color: var(--list-group-hover-bg);
+}
+
+.dark-mode .form-control,
+.dark-mode .form-select {
+    background-color: var(--form-control-bg);
+    border-color: var(--form-control-border);
+    color: var(--form-control-color);
+}
+
+.dark-mode .form-control::placeholder {
+    color: var(--form-control-placeholder);
+}
+
+.dark-mode .form-control:focus,
+.dark-mode .form-select:focus {
+    background-color: var(--form-control-bg);
+    border-color: #0d6efd; /* Bootstrap primary blue */
+    color: var(--form-control-color);
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.dark-mode .form-label {
+    color: var(--text-color);
+}
+
+.dark-mode .table {
+    --bs-table-bg: var(--table-bg);
+    --bs-table-color: var(--table-text);
+    --bs-table-border-color: var(--table-border);
+}
+
+.dark-mode .table-striped tbody tr:nth-of-type(odd) {
+    --bs-table-accent-bg: var(--table-striped-bg);
+}
+
+.dark-mode .table-hover tbody tr:hover {
+    --bs-table-accent-bg: var(--table-hover-bg);
+}
+
+.dark-mode .alert-success {
+    --bs-alert-bg: var(--alert-success-bg);
+    --bs-alert-border-color: var(--alert-success-border);
+    --bs-alert-color: var(--alert-success-text);
+}
+
+.dark-mode .alert-danger {
+    --bs-alert-bg: var(--alert-danger-bg);
+    --bs-alert-border-color: var(--alert-danger-border);
+    --bs-alert-color: var(--alert-danger-text);
+}
+
+.dark-mode .alert-info {
+    --bs-alert-bg: var(--alert-info-bg);
+    --bs-alert-border-color: var(--alert-info-border);
+    --bs-alert-color: var(--alert-info-text);
+}
+
+.dark-mode .alert-warning {
+    --bs-alert-bg: var(--alert-warning-bg);
+    --bs-alert-border-color: var(--alert-warning-border);
+    --bs-alert-color: var(--alert-warning-text);
+}
+
+.dark-mode .btn-primary {
+    --bs-btn-bg: #0d6efd;
+    --bs-btn-border-color: #0d6efd;
+    --bs-btn-hover-bg: #0b5ed7;
+    --bs-btn-hover-border-color: #0a58ca;
+    --bs-btn-active-bg: #0a58ca;
+    --bs-btn-active-border-color: #0953b3;
+}
+
+.dark-mode .btn-secondary {
+    --bs-btn-bg: #6c757d;
+    --bs-btn-border-color: #6c757d;
+    --bs-btn-hover-bg: #5c636a;
+    --bs-btn-hover-border-color: #565e64;
+    --bs-btn-active-bg: #565e64;
+    --bs-btn-active-border-color: #51585e;
+}
+
+.dark-mode .btn-success {
+    --bs-btn-bg: #198754;
+    --bs-btn-border-color: #198754;
+    --bs-btn-hover-bg: #157347;
+    --bs-btn-hover-border-color: #146c43;
+    --bs-btn-active-bg: #146c43;
+    --bs-btn-active-border-color: #13653f;
+}
+
+.dark-mode .btn-info {
+    --bs-btn-bg: #0dcaf0;
+    --bs-btn-border-color: #0dcaf0;
+    --bs-btn-hover-bg: #31d2f2;
+    --bs-btn-hover-border-color: #25cff2;
+    --bs-btn-active-bg: #25cff2;
+    --bs-btn-active-border-color: #23c8eb;
+}
+
+.dark-mode .badge {
+    color: #fff;
+}
+
+.dark-mode .badge.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+.dark-mode .badge.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529 !important; /* Ensure text is visible on yellow */
+}
+
+.dark-mode .badge.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+/* Optional: Add some spacing for the main content */
+.container.mt-4 {
+    padding-bottom: 60px; /* Add padding at the bottom */
+}
+
+/* Style for the external link icon */
+.list-group-item a i {
+    margin-left: 5px;
+    font-size: 0.9em;
+}
+
+/* Ensure images/screenshots are styled */
+.dark-mode img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--card-border);
+    border-radius: 5px;
+}

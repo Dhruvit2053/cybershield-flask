@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Report Confirmed{% endblock %}
+
+{% block content %}
+<div class="alert alert-success text-center" role="alert">
+    <h4 class="alert-heading">Report Submitted Successfully!</h4>
+    <p>Thank you for reporting the incident. Your report has been submitted anonymously.</p>
+    <hr>
+    <p class="mb-0">Your Report ID is: <strong>{{ report_id }}</strong></p>
+    <p>Please keep this ID for your reference (though reports are anonymous, this ID helps tracking internally if needed).</p>
+</div>
+
+<div class="text-center mt-4">
+    <a href="{{ url_for('report') }}" class="btn btn-secondary me-2">Submit Another Report</a>
+    <a href="{{ url_for('help_page') }}" class="btn btn-info">Visit Help & Awareness Page</a>
+</div>
+{% endblock %}

@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Help & Awareness{% endblock %}
+
+{% block content %}
+<h1 class="mb-4 text-center">Help & Awareness</h1>
+
+<section class="mb-5">
+    <h2 class="mb-3">Cyber Helpline Numbers (India)</h2>
+    <ul class="list-group">
+        {% for helpline in helplines %}
+        <li class="list-group-item d-flex justify-content-between align-items-start">
+            <div class="ms-2 me-auto">
+                <div class="fw-bold">{{ helpline.name }}</div>
+                {{ helpline.details }}
+            </div>
+            <span class="badge bg-primary rounded-pill">{{ helpline.number }}</span>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+
+<section class="mb-5">
+    <h2 class="mb-3">Tips on How to Handle Cyberbullying</h2>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        {% for tip in tips %}
+        <div class="col">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">{{ tip.title }}</h5>
+                    <p class="card-text">{{ tip.text }}</p>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="mb-5">
+    <h2 class="mb-3">Awareness Videos</h2>
+    <div class="row">
+        {% for video in youtube_videos %}
+        <div class="col-md-6 mb-4">
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube.com/embed/{{ video.id }}" title="{{ video.title }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p class="text-center mt-2">{{ video.title }}</p>
+        </div>
+        {% endfor %}
+    </div>
+    <div class="alert alert-warning" role="alert">
+        <strong>Note:</strong> Please replace the placeholder YouTube video IDs with actual relevant videos.
+    </div>
+</section>
+
+<section class="mb-5">
+    <h2 class="mb-3">Useful Government Reporting Links</h2>
+    <ul class="list-group">
+        {% for link in gov_links %}
+        <li class="list-group-item">
+            <a href="{{ link.url }}" target="_blank">{{ link.text }} <i class="fas fa-external-link-alt"></i></a>
+        </li>
+        {% endfor %}
+    </ul>
+     <div class="alert alert-warning mt-3" role="alert">
+        <strong>Note:</strong> Please verify the validity and currency of these links with official sources.
+    </div>
+</section>
+
+{% endblock %}

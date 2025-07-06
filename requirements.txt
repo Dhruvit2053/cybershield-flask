@@ -1,0 +1,4 @@
+Flask==2.3.3
+TextBlob==0.17.1
+pandas==2.1.4
+Werkzeug==2.3.7
